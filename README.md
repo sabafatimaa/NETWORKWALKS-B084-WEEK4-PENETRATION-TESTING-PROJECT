@@ -9,11 +9,15 @@
 
 This repository documents the activities performed during **Week 4 of my Cybersecurity & Ethical Hacking Internship at Networkwalks**.
 
-The project involved an authorized black-box penetration test against the web infrastructure of the [REDACTED] Hospital within an educational cybersecurity laboratory environment.
+The project involved an authorized black-box penetration test against the web infrastructure of the Mediroza Hospital within an educational cybersecurity laboratory environment.
 
 The purpose of the assessment was to identify security weaknesses, demonstrate their potential impact, and document the findings professionally.
 
 ---
+
+## Penetration Testing Report
+
+[Download Report (PDF)](https://github.com/sabafatimaa/NETWORKWALKS-B084-WEEK4-PENETRATION-TESTING-PROJECT/blob/main/Mediroza_Penetration_Test_Report.pdf)
 
 ## Objectives
 
@@ -236,10 +240,6 @@ Unauthorized disclosure could reveal sensitive corporate ownership information.
 - Establish a formal vulnerability-management process.
 
 ---
-
-## Penetration Testing Report
-
-[Download Report (PDF)](https://drive.google.com/file/d/16JvbV10Gkl0OFLHvWtfzZmSIXlhbFCBe/view?usp=sharing)
 
 ## Assessment Summary
 
