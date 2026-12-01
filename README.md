@@ -19,6 +19,8 @@ The purpose of the assessment was to identify security weaknesses, demonstrate t
 
 [Download Report (PDF)](https://github.com/sabafatimaa/NETWORKWALKS-B084-WEEK4-PENETRATION-TESTING-PROJECT/blob/main/Mediroza_Penetration_Test_Report.pdf)
 
+---
+
 ## Objectives
 
 The main objectives of this assessment were:
@@ -40,7 +42,7 @@ The main objectives of this assessment were:
 
 | Detail | Information |
 |---|---|
-| Target |[REDACTED] Hospital Web Infrastructure |
+| Target | Hospital Web Infrastructure |
 | Assessment Type | Black-box Penetration Test |
 | Duration | 3 Days |
 | Internship | Cybersecurity & Ethical Hacking |
